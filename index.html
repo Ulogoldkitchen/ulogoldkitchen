@@ -12,13 +12,13 @@
 <meta property="og:description" content="Fine home cooking, from our kitchen to your table. Choose your dishes and send your order on WhatsApp.">
 <meta property="og:url" content="https://ulogoldkitchen.com/">
 <meta property="og:image" content="https://ulogoldkitchen.com/images/celebration-tray.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M14 94V46C14 22 30 6 50 6S86 22 86 46V94Z' fill='%2312301f' stroke='%23d9a11b' stroke-width='4'/%3E%3Cpath d='M32 54H68V68C68 77 62 82 54 82H46C38 82 32 77 32 68Z' fill='%23e2b04a'/%3E%3C/svg%3E">
+<link rel="icon" type="image/webp" href="images/logo.webp">
 <link rel="preload" as="image" href="images/jollof-beef.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"UloGold Kitchen","url":"https://ulogoldkitchen.com/","image":"https://ulogoldkitchen.com/images/celebration-tray.jpg","telephone":"+2348038654179","servesCuisine":["Nigerian","Eastern Nigerian"],"priceRange":"₦₦","description":"Varieties of local dishes and snacks, cooked to order, with delivery within Asaba and Okpanam metropolis and catering.","areaServed":[{"@type":"City","name":"Asaba"},{"@type":"Place","name":"Okpanam"}]}
+{"@context":"https://schema.org","@type":"Restaurant","name":"UloGold Kitchen","url":"https://ulogoldkitchen.com/","image":"https://ulogoldkitchen.com/images/celebration-tray.jpg","telephone":"+2347014491115","servesCuisine":["Nigerian","Eastern Nigerian"],"priceRange":"₦₦","description":"Varieties of local dishes and snacks, cooked to order, with delivery within Asaba and Okpanam metropolis and catering.","areaServed":[{"@type":"City","name":"Asaba"},{"@type":"Place","name":"Okpanam"}]}
 </script>
 <style>
 :root{
@@ -56,6 +56,8 @@ em.gt{font-style:italic;font-weight:500;padding-right:.06em}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:14px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
 .brand svg{width:40px;height:40px}
+.brand img.logo{width:46px;height:46px;border-radius:50%;box-shadow:0 4px 14px #0007}
+.story img.emb{width:min(100%,280px);height:auto;border-radius:50%;box-shadow:0 30px 70px #000b,0 0 0 1px #e2b04a55,0 0 0 14px #e2b04a0d;filter:none}
 .wm{font-family:var(--serif);font-size:1.7rem;font-weight:700;line-height:1}
 .wm b{font-weight:700}
 .wm small{display:block;font:500 .58rem var(--sans);letter-spacing:.5em;color:var(--soft);margin-top:4px}
@@ -422,7 +424,7 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
 <div class="bar"><span class="x">Cooked fresh to order<i></i></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Delivery within <b>Asaba &amp; Okpanam</b> metropolis<span class="x"><i></i>Catering for celebrations</span></div>
 
 <nav class="nav" id="nav" aria-label="Main"><div class="wrap">
- <a class="brand" href="#top" aria-label="UloGold Kitchen home"><svg><use href="#mark"/></svg><span class="wm">Ulo<b class="gt">Gold</b><small>KITCHEN</small></span></a>
+ <a class="brand" href="#top" aria-label="UloGold Kitchen home"><img class="logo" src="images/logo.webp" alt="" width="46" height="46"><span class="wm">Ulo<b class="gt">Gold</b><small>KITCHEN</small></span></a>
  <div class="links"><a class="t" href="#today">Today</a><a class="t" href="#menu">Menu</a><a class="t" href="#catering">Catering</a><a class="t" href="#story">Our story</a><a class="t" href="#faq">FAQs</a><a class="btn gold sm" href="#order">Order now</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menuP"><span></span><span></span><span></span></button></div>
 </div>
  <div class="menuP" id="menuP"><a href="#today">Order of the day</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#story">Our story</a><a href="#faq">FAQs</a></div>
@@ -441,7 +443,7 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
  <div class="visual" aria-hidden="true">
   <div class="arch a1"><img src="images/jollof-beef.jpg" alt="" fetchpriority="high"></div>
   <div class="arch a2"><img src="images/celebration-tray.jpg" alt=""></div>
-  <svg class="badge" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#0a1a12" stroke="url(#gg)" stroke-width="1.2"/><g class="rot"><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" fill="none"/><text><textPath href="#cp">COOKED FRESH · TO ORDER · ULOGOLD ·</textPath></text></g><use href="#mark" x="38" y="36" width="44" height="44"/></svg>
+  <svg class="badge" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#0a1a12" stroke="url(#gg)" stroke-width="1.2"/><g class="rot"><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" fill="none"/><text><textPath href="#cp">COOKED FRESH · TO ORDER · ULOGOLD ·</textPath></text></g><image href="images/logo.webp" x="34" y="34" width="52" height="52"/></svg>
   <div class="tag"><img src="images/oha.jpg" alt=""><div><small>From the East</small><b>Oha Soup</b></div></div>
  </div>
 </div></header>
@@ -502,7 +504,7 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
 </div></section>
 
 <section class="story dark" id="story"><div class="wrap">
- <svg class="emb rv" viewBox="0 0 100 100" role="img" aria-label="UloGold Kitchen emblem"><path d="M14 94V46C14 22 30 6 50 6S86 22 86 46V94Z" fill="#12301f" stroke="url(#gg)" stroke-width="1.6"/><path d="M21 90V47C21 27 33 14 50 14S79 27 79 47V90Z" fill="none" stroke="#e2b04a" stroke-width=".6" stroke-dasharray="1.5 2.5"/><g class="steam" fill="none" stroke="#f5d98a" stroke-width="2.2" stroke-linecap="round"><path d="M41 42C37 36 45 33 41 26"/><path d="M50 42C46 35 54 32 50 23"/><path d="M59 42C55 36 63 33 59 26"/></g><path d="M31 50H69" stroke="url(#gg)" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M32 54H68V68C68 77 62 82 54 82H46C38 82 32 77 32 68Z" fill="url(#gg)"/><path d="M32 58H26V64H32M68 58H74V64H68" fill="none" stroke="url(#gg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="50" y="76" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="21" fill="#12301f">UG</text></svg>
+ <img class="emb rv" src="images/logo.webp" alt="UloGold Kitchen logo" width="240" height="240" loading="lazy">
  <div class="rv d1">
   <span class="eyebrow">Our story</span>
   <p class="quote">&ldquo;Cooking is more than what we do. <span class="gt">It is how we serve.</span>&rdquo;</p>
@@ -538,14 +540,14 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
    <div><label for="phone">Your phone number</label><input id="phone" type="tel" autocomplete="tel"></div>
    <div><label for="mode">Delivery or pickup</label><select id="mode"><option>Delivery</option><option>Pickup</option></select></div>
    <div><label for="when">Date and time wanted</label><input id="when" placeholder="e.g. Saturday, 1pm"></div>
-   <div class="full" id="addrBox"><label for="addr">Delivery address</label><textarea id="addr" rows="2" autocomplete="street-address"></textarea></div>
+   <div class="full" id="addrBox"><label for="addr">Delivery address</label><textarea id="addr" rows="2" autocomplete="street-address" placeholder="Your address in Asaba or Okpanam"></textarea></div>
    <div class="full"><label for="notes">Notes (spice level, allergies)</label><textarea id="notes" rows="3"></textarea></div>
   </div>
   <div class="sum rv d1">
    <h3>Your order</h3>
    <div id="lines"></div>
    <div class="t"><span>Food total</span><span id="total">&#8358;0</span></div>
-   <p class="note">Delivery fee is confirmed on WhatsApp.</p>
+   <p class="note">Delivery within Asaba and Okpanam metropolis. The fee is confirmed on WhatsApp.</p>
    <p class="err" id="err" role="alert"></p>
    <button class="btn gold" id="send" style="width:100%">Send order on WhatsApp</button>
   </div>
@@ -555,9 +557,9 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
 
 <footer><div class="wrap">
  <div class="cols">
-  <div><a class="brand" href="#top" aria-label="UloGold Kitchen home"><svg><use href="#mark"/></svg><span class="wm">Ulo<b class="gt">Gold</b><small>KITCHEN</small></span></a><p class="big">Fine home cooking, Nigerian and Eastern.</p><p>Delivering within Asaba and Okpanam metropolis.</p></div>
+  <div><a class="brand" href="#top" aria-label="UloGold Kitchen home"><img class="logo" src="images/logo.webp" alt="" width="46" height="46"><span class="wm">Ulo<b class="gt">Gold</b><small>KITCHEN</small></span></a><p class="big">Fine home cooking, Nigerian and Eastern.</p><p>Delivering within Asaba and Okpanam metropolis.</p></div>
   <div><h5>Explore</h5><ul><li><a href="#today">Order of the day</a></li><li><a href="#menu">Menu</a></li><li><a href="#catering">Catering</a></li><li><a href="#story">Our story</a></li><li><a href="#faq">FAQs</a></li></ul></div>
-  <div><h5>Orders &amp; enquiries</h5><ul><li><a id="footWa" href="#" target="_blank" rel="noopener">WhatsApp +234 803 865 4179</a></li><li><a href="tel:+2348038654179">Call +234 803 865 4179</a></li><li><a href="#order">Place an order</a></li></ul></div>
+  <div><h5>Orders &amp; enquiries</h5><ul><li><a id="footWa" href="#" target="_blank" rel="noopener">WhatsApp +234 701 449 1115</a></li><li><a href="tel:+2347014491115">Call +234 701 449 1115</a></li><li><a href="#order">Place an order</a></li></ul></div>
  </div>
  <div class="base"><span>&copy; <span id="yr"></span> UloGold Kitchen. All rights reserved.</span><span>Cooked fresh, served with care.</span></div>
 </div></footer>
@@ -575,7 +577,7 @@ dialog button{position:fixed;right:22px;top:22px;width:46px;height:46px;border-r
    Photos live in the images folder: img:"oha" means images/oha.jpg.
    To mark a dish sold out, add soldOut:true to its line.
    neg:true shows "Negotiable". ask:true shows "Price on request". */
-var WA = "2348038654179";
+var WA = "2347014491115";
 var NOTES = {
  "Soups and Stews":"Rich, slow-cooked and full of flavour.",
  "Rice and Meals":"Party-style rice and complete meals.",
